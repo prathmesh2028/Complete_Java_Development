@@ -36,9 +36,9 @@ DevOps → Cloud → Microservices → Spring AI
 
 ## 🌟 Course Phases
 
-| Phase | Topic | Status         |
-|-------|-------|----------------|
-| 1 | Core Java Basics | ✅Completed✔️  |
+| Phase | Topic | Status |
+|-------|-------|--------|
+| 1 | Core Java Basics | ✅ Completed |
 | 2 | Control Flow, OOP Basics & Arrays | 🔄 In Progress |
 | 3 | Advanced Arrays, Strings & OOP Concepts | ⏳ Not Started |
 | 4 | Inheritance, Polymorphism & Abstraction | ⏳ Not Started |
@@ -51,6 +51,49 @@ DevOps → Cloud → Microservices → Spring AI
 | 11 | Spring Ecosystem (Spring, REST, JPA, Security, JWT) | ⏳ Not Started |
 | 12 | DevOps & Cloud (Docker, Kafka, Jenkins, Terraform) | ⏳ Not Started |
 | 13 | AI & Microservices (Spring AI, Microservices) | ⏳ Not Started |
+
+---
+
+## 📝 Study Guidelines
+
+### ⚠️ Topics to Avoid (As Fresher)
+- Gradle (in depth)
+- JVM internals
+- Servlet (only learn basic API creation) & JSP
+- Spring Cloud (in depth)
+- WebFlux / Reactive Programming
+
+### ✅ Focus Areas
+- **Java Versions**: Java 1.8 and Java 17 only
+- Study differences and new features between these versions
+- JVM Memory & Garbage Collector (Good to have)
+- Java 17 Features: Virtual Threads, Records
+
+### 🎯 Before Spring Boot (Must Have)
+- IOC (Inversion of Control)
+- DI (Dependency Injection)
+- Core Spring (small XML projects)
+
+### 🎯 Spring Boot Must Have
+- IOC & DI
+- REST APIs (in depth)
+- Layered Architecture (Controller → Service → Repository)
+- Spring Data JPA
+- Validations + Exceptions
+- YML + Profiles
+- Spring Security + JWT
+- JUnit, Mockito
+
+### 🎯 Spring Boot Good to Have
+- Swagger / API Docs
+- Actuator
+- Redis
+- Microservices (architecture basics only)
+
+### ⚠️ Spring Boot to Skip
+- XML Config
+- Spring MVC Views (rarely used now)
+- Hibernate deep dive (if using JPA)
 
 ---
 
@@ -77,54 +120,6 @@ DevOps → Cloud → Microservices → Spring AI
 ---
 
 <div align="center">
-
-## avoiding studying these as a fresher
-1. Gradle (in depth)
-3. Only study about java 1.8 and java 17 only as of now
-
-## Good to have
-1. Java 17 (Virtual Threads , Records)
-2. JVM memory
-3. Garbage collector
-
-## core java ( to skip )
-1. JVM internals
-2. Servlet(just simply learn how can you make your first API) and JSP
-
-Study majorly java 1.8 and java 17 and their diff , new features in them and so on , do not explore other ones , just go through them 
-
-## before jumping to spring boot , here are must to have features
-1. IOC and DI (dependency injection)
-2. Core Spring( a few small XML projects)
-
-## spring boot must have
-1. IOC & DI
-2. REST APIs (in depth)
-3. Layered architecture ( controller -> service -> repo)
-4. Spring DATA JPA 
-5. Validations + exceptions
-6. YML + profiles
-7. Spring security + JWT
-8. JUnit , Mockito
-
-
-## Spring boot good to have
-1. Swagger / API docs
-2. Actuator
-3. Redis
-4. Microservices ( only architecture as a fresher and more)
-
-## Spring boot skip
-1. XML config
-2. Spring MVC views (Rarely used now )
-3. Using JPA ? => Skip the Hibernate deep dive
-
-## spring cloud in depth
-Skip as a fresher
-For experienced you must have
-
-## Webflux / Reactive 
-for fresher skip , for experienced must have
 
 ### 🌟 Happy Coding! 🌟
 
