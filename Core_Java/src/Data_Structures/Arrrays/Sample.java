@@ -1,4 +1,4 @@
-package Data_Structures.Arrays;
+package Data_Structures.Arrrays;
 
 import java.util.Arrays;
 
