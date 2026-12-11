@@ -78,6 +78,54 @@ DevOps → Cloud → Microservices → Spring AI
 
 <div align="center">
 
+## avoiding studying these as a fresher
+1. Gradle (in depth)
+3. Only study about java 1.8 and java 17 only as of now
+
+## Good to have
+1. Java 17 (Virtual Threads , Records)
+2. JVM memory
+3. Garbage collector
+
+## core java ( to skip )
+1. JVM internals
+2. Servlet(just simply learn how can you make your first API) and JSP
+
+Study majorly java 1.8 and java 17 and their diff , new features in them and so on , do not explore other ones , just go through them 
+
+## before jumping to spring boot , here are must to have features
+1. IOC and DI (dependency injection)
+2. Core Spring( a few small XML projects)
+
+## spring boot must have
+1. IOC & DI
+2. REST APIs (in depth)
+3. Layered architecture ( controller -> service -> repo)
+4. Spring DATA JPA 
+5. Validations + exceptions
+6. YML + profiles
+7. Spring security + JWT
+8. JUnit , Mockito
+
+
+## Spring boot good to have
+1. Swagger / API docs
+2. Actuator
+3. Redis
+4. Microservices ( only architecture as a fresher and more)
+
+## Spring boot skip
+1. XML config
+2. Spring MVC views (Rarely used now )
+3. Using JPA ? => Skip the Hibernate deep dive
+
+## spring cloud in depth
+Skip as a fresher
+For experienced you must have
+
+## Webflux / Reactive 
+for fresher skip , for experienced must have
+
 ### 🌟 Happy Coding! 🌟
 
 *"The only way to learn a new programming language is by writing programs in it."* - Dennis Ritchie
