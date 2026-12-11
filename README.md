@@ -36,10 +36,10 @@ DevOps → Cloud → Microservices → Spring AI
 
 ## 🌟 Course Phases
 
-| Phase | Topic | Status |
-|-------|-------|--------|
-| 1 | Core Java Basics | 🔄 In Progress |
-| 2 | Control Flow, OOP Basics & Arrays | ⏳ Not Started |
+| Phase | Topic | Status         |
+|-------|-------|----------------|
+| 1 | Core Java Basics | ✅Completed✔️  |
+| 2 | Control Flow, OOP Basics & Arrays | 🔄 In Progress |
 | 3 | Advanced Arrays, Strings & OOP Concepts | ⏳ Not Started |
 | 4 | Inheritance, Polymorphism & Abstraction | ⏳ Not Started |
 | 5 | Interfaces, Enums, Lambda & Exception Handling | ⏳ Not Started |
