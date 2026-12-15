@@ -28,5 +28,15 @@ public class Sample {
         System.out.println();
 
         System.out.println(Arrays.toString(num));
+
+
+        // DRAWBACKS OF ARRAY
+        /*
+        1.Array is an object , and takes space in heap , takes out contagious memory
+        2. Everytime searching , it will traverse through all the way from start
+        3. It is fast
+        4. Can be used to store multiple values
+        5. Can throw ArrayIndexOutOfBoundsException
+         */
     }
 }
