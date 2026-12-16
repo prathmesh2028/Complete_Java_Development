@@ -1,1 +1,7 @@
 String s = new String("prathmesh") // creates a new string here
+
+Mutable string
+1. StringBuffer
+2. StringBuilder
+
+Immutable string
