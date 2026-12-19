@@ -1,0 +1,6 @@
+Multiple inheritance in java will not work
+due to ambiguity
+
+
+every constructor has by default super of parent class
+every class in java extends object class
