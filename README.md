@@ -41,8 +41,8 @@ DevOps → Cloud → Microservices → Spring AI
 | 1 | Core Java Basics | ✅ Completed   |
 | 2 | Control Flow, OOP Basics & Arrays | ✅ Completed   |
 | 3 | Advanced Arrays, Strings & OOP Concepts | ✅ Completed   |
-| 4 | Inheritance, Polymorphism & Abstraction | ⏳ In progress |
-| 5 | Interfaces, Enums, Lambda & Exception Handling | ⏳ Not Started |
+| 4 | Inheritance, Polymorphism & Abstraction | ✅ Completed   |
+| 5 | Interfaces, Enums, Lambda & Exception Handling | ⏳ In Progress |
 | 6 | Multi-Threading, Collections & Streams Intro | ⏳ Not Started |
 | 7 | Advanced Streams & Optional Class | ⏳ Not Started |
 | 8 | Build Tools & Testing (Maven, Gradle, JUnit) | ⏳ Not Started |
